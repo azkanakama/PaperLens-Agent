@@ -1,0 +1,29 @@
+{
+  "review_topic": "agentic and long-context AI systems",
+  "papers": [
+    {
+      "id": "P1",
+      "file": "agentic_workflows_paper.md",
+      "title": "Agentic Workflows for Reliable Software Engineering Tasks",
+      "year": 2025,
+      "venue": "PracticalAI Systems Symposium",
+      "tags": ["agents", "software-engineering", "evaluation"]
+    },
+    {
+      "id": "P2",
+      "file": "multimodal_reasoning_paper.md",
+      "title": "Multimodal Reasoning under Resource Constraints",
+      "year": 2025,
+      "venue": "Efficient Multimodal Models Workshop",
+      "tags": ["multimodal", "retrieval", "efficiency"]
+    },
+    {
+      "id": "P3",
+      "file": "long_context_evaluation_paper.md",
+      "title": "Long-Context Evaluation: When 1M Tokens Helps and When It Hurts",
+      "year": 2026,
+      "venue": "Long-Context Workshop",
+      "tags": ["long-context", "evaluation", "1M-context"]
+    }
+  ]
+}
